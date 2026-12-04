@@ -1,4 +1,4 @@
-public class Lettera.java {
+public class Lettera {
     public static void main(String[] args) {
         System.out.println("        #######");
         System.out.println("        #");
